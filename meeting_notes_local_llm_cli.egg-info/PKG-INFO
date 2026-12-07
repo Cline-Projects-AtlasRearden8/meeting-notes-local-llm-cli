@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: meeting-notes-local-llm-cli
+Version: 0.1.0
+Summary: Python CLI for capturing meeting notes and using local LLM to summarize and extract action items
+License-Expression: MIT
+Requires-Python: >=3.10
+License-File: LICENSE
+Dynamic: license-file

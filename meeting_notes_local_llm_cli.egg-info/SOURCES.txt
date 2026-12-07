@@ -1,0 +1,15 @@
+LICENSE
+README.md
+pyproject.toml
+meeting_notes_cli/__init__.py
+meeting_notes_cli/__main__.py
+meeting_notes_cli/cli.py
+meeting_notes_cli/llm.py
+meeting_notes_cli/output.py
+meeting_notes_cli/parser.py
+meeting_notes_local_llm_cli.egg-info/PKG-INFO
+meeting_notes_local_llm_cli.egg-info/SOURCES.txt
+meeting_notes_local_llm_cli.egg-info/dependency_links.txt
+meeting_notes_local_llm_cli.egg-info/entry_points.txt
+meeting_notes_local_llm_cli.egg-info/top_level.txt
+tests/test_parser.py

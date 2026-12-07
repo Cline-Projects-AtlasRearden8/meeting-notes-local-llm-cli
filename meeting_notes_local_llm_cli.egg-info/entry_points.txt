@@ -1,0 +1,2 @@
+[console_scripts]
+meeting-notes-cli = meeting_notes_cli.cli:main
