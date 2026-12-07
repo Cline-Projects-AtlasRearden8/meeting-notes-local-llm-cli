@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meeting-notes-local-llm-cli"
+version = "0.1.0"
+description = "Python CLI for capturing meeting notes and using local LLM to summarize and extract action items"
+requires-python = ">=3.10"
+license = "MIT"
+
+[project.scripts]
+meeting-notes-cli = "meeting_notes_cli.cli:main"
